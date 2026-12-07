@@ -1,0 +1,4 @@
+seismogram_A.csv: P-wave arrived at 108.42 s and S-wave at 144.08 s (S-P = 35.66 s). The earthquake was 306 km away and happened at t = 59.0 s. PGV = 1.510 cm/s, magnitude M = 6.7.
+seismogram_B.csv: P-wave arrived at 84.25 s and S-wave at 102.43 s (S-P = 18.18 s). The earthquake was 156 km away and happened at t = 59.1 s. PGV = 0.571 cm/s, magnitude M = 5.4.
+
+Closest earthquake: seismogram_B.csv. Strongest earthquake: seismogram_A.csv.
